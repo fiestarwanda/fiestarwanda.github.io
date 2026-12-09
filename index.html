@@ -60,7 +60,7 @@ button:disabled{opacity:.6}
       var datos=new URLSearchParams(); datos.append(ENTRY,n);
       await fetch(FORM_URL,{method:'POST',mode:'no-cors',body:datos});
       nameEl.hidden=true; btn.hidden=true; msg.style.marginTop='0';
-      msg.textContent='Listo, estás anotado/a. Recordá que la entrada gratuita es válida de 00hs a 01:30hs. Abajo te dejamos la playlist de los infaltables en Fiesta Rwanda 🪩';
+      msg.textContent='Listo, estás anotado/a. Recordá que la entrada gratuita es <b>válida de 00hs a 01:30hs</b>. Abajo te dejamos la playlist de los infaltables en Fiesta Rwanda 🪩';
       document.getElementById('playlist').hidden=false;
     }catch(e){
       msg.textContent='No pudimos anotarte. Probá de nuevo o escribinos.';
